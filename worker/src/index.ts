@@ -31,6 +31,11 @@ const MAX_TOKENS = { full: 1024, widget: 600 } as const
 
 export default {
   async fetch(request: Request, env: Env): Promise<Response> {
+    // Health endpoint for monitoring: is the Supabase heartbeat fresh? Answers fresh or stale, no data.
+    if (new URL(request.url).pathname === '/health') {
+      return heartbeatStatus(env)
+    }
+
     const origin = request.headers.get('Origin') ?? ''
     const allowed = env.ALLOWED_ORIGINS.split(',').map((o) => o.trim())
     const cors = corsHeaders(allowed.includes(origin) ? origin : null)
@@ -233,5 +238,23 @@ function json(body: unknown, status: number, headers: Record<string, string>): R
   return new Response(JSON.stringify(body), {
     status,
     headers: { ...headers, 'Content-Type': 'application/json' },
+  })
+}
+
+async function heartbeatStatus(env: Env): Promise<Response> {
+  const res = await fetch(`${env.SUPABASE_URL}/rest/v1/rpc/heartbeat_status`, {
+    method: 'POST',
+    headers: {
+      apikey: env.SUPABASE_ANON_KEY,
+      Authorization: `Bearer ${env.SUPABASE_ANON_KEY}`,
+      'Content-Type': 'application/json',
+    },
+    body: '{}',
+  }).catch(() => null)
+  if (!res?.ok) return new Response('heartbeat unknown', { status: 503, headers: { 'Cache-Control': 'no-store' } })
+  const status = (await res.json()) as string
+  return new Response(`heartbeat ${status}`, {
+    status: status === 'fresh' ? 200 : 503,
+    headers: { 'Cache-Control': 'no-store' },
   })
 }
