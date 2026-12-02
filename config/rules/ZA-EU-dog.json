@@ -147,7 +147,7 @@
       },
       "dependsOn": ["three_month_clearance"],
       "required": true,
-      "notes": "Book 4–6 weeks in advance — accredited vets have limited slots and you cannot afford to miss this window. Bring all prior documents: microchip record, vaccination certificate with batch sticker, and titer test result (original). The dewormer must contain praziquantel or epsiprantel and must be administered by the vet (not at home). Timing is critical: treatment must occur no more than 120 hours (5 days) and no less than 24 hours before EU entry."
+      "notes": "Book 4–6 weeks in advance — accredited vets have limited slots and you cannot afford to miss this window. Bring all prior documents: microchip record, vaccination certificate with batch sticker, and titer test result (original). The dewormer must contain praziquantel or epsiprantel and must be administered by the vet (not at home). Timing is critical: treatment must occur no more than 72 hours (3 days) and no less than 24 hours before EU entry."
     },
     {
       "id": "eu_health_certificate",
