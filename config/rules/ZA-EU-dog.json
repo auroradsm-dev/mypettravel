@@ -7,8 +7,8 @@
   "version": "1.0.0",
   "lastVerified": "2026-05-02",
   "officialSource": "https://ec.europa.eu/food/animals/movement-pets_en",
-  "regulationReference": "EU Regulation 576/2013 + Commission Implementing Regulation 577/2013",
-  "notes": "South Africa is an unlisted Part 2 country under EU Regulation 576/2013. The titer test and 3-month waiting period are mandatory with no exceptions. Some EU member states (Finland, Malta, Ireland) have additional requirements — check destination-country override rulesets. Valid for non-commercial movement of up to 5 dogs.",
+  "regulationReference": "EU Regulation 576/2013 + Commission Implementing Regulations (EU) 2026/636 and 2026/705 (these replaced 577/2013 from 22 April 2026)",
+  "notes": "South Africa is not on the EU list of approved countries (Annex I or II of Implementing Regulation (EU) 2026/636). The titer test and 3-month waiting period are mandatory with no exceptions. Some EU member states (Finland, Malta, Ireland) have additional requirements — check destination-country override rulesets. Valid for non-commercial movement of up to 5 dogs.",
   "minimumLeadTimeWarning": {
     "days": 150,
     "message": "Relocating a dog from South Africa to the EU takes at least 5 months minimum due to mandatory vaccination and waiting periods. Start now to avoid missing your travel date."
@@ -74,7 +74,7 @@
       "type": "action",
       "title": "Rabies antibody titer test — blood draw",
       "description": "Have a blood sample taken by a vet and sent to an EU-approved laboratory for a rabies antibody titration test (FAVN or RFFIT method). The sample must be taken at least 30 days after the rabies vaccination.",
-      "why": "South Africa is an unlisted country under EU Regulation 576/2013. A passing titer test result (≥0.5 IU/ml) is a hard entry requirement. The 3-month EU waiting period starts from this blood sample date.",
+      "why": "South Africa is not listed in Annex I or II of Implementing Regulation (EU) 2026/636. A passing titer test result (≥0.5 IU/ml) is a hard entry requirement. The 3-month EU waiting period starts from this blood sample date.",
       "category": "vaccination",
       "documents": [
         "Lab submission form",
@@ -114,7 +114,7 @@
       "type": "milestone",
       "title": "3-month EU waiting period",
       "description": "EU regulations require travel to occur at least 3 months (90 days) after the date the successful blood sample was taken. This is automatic — no action needed, just wait.",
-      "why": "This is a fixed EU regulatory requirement for dogs from unlisted countries (EU Regulation 576/2013, Annex II Part 2). There are no exceptions, waivers, or workarounds.",
+      "why": "This is a fixed EU regulatory requirement for dogs from unlisted countries (not listed in Annex I or II of Implementing Regulation (EU) 2026/636). There are no exceptions, waivers, or workarounds.",
       "category": "vaccination",
       "documents": [],
       "timing": {
@@ -174,9 +174,9 @@
     {
       "id": "state_vet_endorsement",
       "type": "action",
-      "title": "State Veterinarian endorsement (DALRRD)",
-      "description": "Have the completed health certificate endorsed by the State Veterinarian at a DALRRD (Department of Agriculture, Land Reform and Rural Development) office.",
-      "why": "The EU requires health certificates from Part 2 countries to be signed by an 'official veterinarian'. In South Africa this means State Vet endorsement after the private vet completes the certificate.",
+      "title": "State Veterinarian endorsement (Department of Agriculture)",
+      "description": "Have the completed health certificate endorsed by the State Veterinarian at a Department of Agriculture state vet office (formerly DALRRD).",
+      "why": "The EU requires health certificates from non-EU countries to be signed by an 'official veterinarian'. In South Africa this means State Vet endorsement after the private vet completes the certificate.",
       "category": "health_cert",
       "documents": [
         "Completed health certificate (from private vet)",
@@ -210,9 +210,9 @@
     {
       "id": "aia_permit",
       "type": "action",
-      "title": "Apply for AIA permit (DALRRD)",
-      "description": "Apply to DALRRD (Department of Agriculture, Land Reform and Rural Development) via email for the Animal Import Authorisation (AIA) permit required by the EU. Once approved, the permit is emailed to you — then request the original to be couriered to your address.",
-      "why": "The EU requires an AIA permit issued by DALRRD before your dog can be exported from South Africa. You need the original physical document for travel — allow enough time for the courier delivery before your departure.",
+      "title": "Apply for AIA permit (Department of Agriculture)",
+      "description": "Apply to the Department of Agriculture (formerly DALRRD) via email for the Animal Import Authorisation (AIA) permit. South Africa's state vet export team asks for it before your dog can leave. Once approved, the permit is emailed to you — then request the original to be couriered to your address.",
+      "why": "South Africa's state vet export team requires an AIA permit from the Department of Agriculture before your dog can be exported. It is a South African requirement, not an EU one. You need the original physical document for travel — allow enough time for the courier delivery before your departure.",
       "category": "permit",
       "documents": [
         "AIA permit (emailed copy for reference)",
@@ -224,7 +224,7 @@
       },
       "dependsOn": [],
       "required": true,
-      "notes": "Apply well in advance — processing time varies. Email DALRRD at the relevant provincial office. Once you receive the email confirmation, immediately request the original be couriered so it arrives before your travel date. Keep the emailed copy as a backup."
+      "notes": "Apply well in advance — processing time varies. Email the Department of Agriculture at the relevant provincial office. Once you receive the email confirmation, immediately request the original be couriered so it arrives before your travel date. Keep the emailed copy as a backup."
     },
     {
       "id": "transfer_to_airport",

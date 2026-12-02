@@ -7,7 +7,7 @@
   "schemaVersion": "1.0.0",
   "version": "1.0.0",
   "lastVerified": "2026-05-02",
-  "officialSource": "https://www.ruokavirasto.fi/en/animals/animal-health-and-diseases/import-and-export/",
+  "officialSource": "https://www.ruokavirasto.fi/en/themes/import-and-export/import/animals-and-animal-products/animals-and-gametes/dogs-cats-and-ferrets/non-commercial-movement",
   "regulationReference": "EU Regulation 576/2013 + Finnish Food Authority requirements",
   "extendsRuleset": "ZA-EU-dog",
   "notes": "Finland requires tapeworm (Echinococcus) treatment in addition to all standard EU requirements. Treatment must be administered by a vet 1–5 days before arrival in Finland.",

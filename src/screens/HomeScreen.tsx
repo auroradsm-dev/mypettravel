@@ -211,12 +211,18 @@ export default function HomeScreen() {
         />
       </View>
 
+      {/* ── DISCLAIMER ─────────────────────────────────────────────────────────── */}
+      <Text style={styles.disclaimer}>
+        My Pet Travel follows official EU and destination country sources and checks key official sources for changes. It does not monitor South African export rules. Always confirm your plan with your vet, your local state vet and the official site of your destination country before you travel.
+      </Text>
+
     </ScrollView>
   )
 }
 
 const styles = StyleSheet.create({
   container: { flex: 1, backgroundColor: colors.bg },
+  disclaimer: { fontSize: 12, lineHeight: 18, color: colors.textSoft, marginTop: 24, textAlign: 'center' },
   scroll: { maxWidth: 900, width: '100%', alignSelf: 'center', paddingHorizontal: 20, paddingTop: 8, paddingBottom: 60 },
 
   // ── Hero ──
