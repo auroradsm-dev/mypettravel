@@ -580,9 +580,11 @@ export default function CalendarView({
               onPress={() => handleDayPress(day)}
               disabled={compact && !hasEntries}
               activeOpacity={hasEntries ? 0.7 : 0.9}
-              // Desktop hover — only fires on non-touch devices
-                      onMouseEnter={isTouchOnly ? undefined : () => handleMouseEnter(day)}
-              onMouseLeave={isTouchOnly ? undefined : () => setHoverTooltip(null)}
+              // Desktop hover, web only: React Native's types don't know these props
+              {...(isTouchOnly ? {} : ({
+                onMouseEnter: () => handleMouseEnter(day),
+                onMouseLeave: () => setHoverTooltip(null),
+              } as object))}
             >
               <View style={[cal.dayBubble, isToday && cal.todayBubble]}>
                 <Text style={[
