@@ -187,7 +187,10 @@ export default function SetupScreen() {
           {selectedCountry?.hasOverride && (
             <View style={styles.overrideNote}>
               <Text style={styles.overrideNoteText}>
-                ✦  {selectedCountry.name} has additional entry requirements — these are included in your plan.
+                ✦  {selectedCountry.name} has extra entry requirements. They are included in your plan.
+                {selectedCountry.code === 'MT'
+                  ? " We don't check Malta's official sources for changes yet, so confirm with Malta's Veterinary Regulation Directorate before you travel."
+                  : ''}
               </Text>
             </View>
           )}
